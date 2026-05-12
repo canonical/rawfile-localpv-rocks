@@ -32,7 +32,7 @@ pyyaml==6.0.2
     #   pykube-ng
 requests==2.32.5
     # via pykube-ng
-urllib3==2.2.3
+urllib3==2.7.0
     # via
     #   pykube-ng
     #   requests
